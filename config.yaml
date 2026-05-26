@@ -1,0 +1,17 @@
+course: EESC 5704 Geologic Field Methods
+run:
+  log_level: INFO
+  title: Geologic Field Methods
+paths:
+  data_dir: data
+  outputs:
+    traverse_map: data/traverse_map.png
+input_files:
+  traverse: traverse.csv
+  strike_dip: strike_dip.csv
+npwgd:
+  query: MID_ATLANTIC_LOCATIONS
+parameters:
+  site_sample_n: 40
+  coord_scale: 1000
+  random_state: 42

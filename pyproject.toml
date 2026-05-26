@@ -1,0 +1,15 @@
+[project]
+name = "geologic-field-methods"
+version = "0.1.0"
+description = "Geologic traverse analysis and NPWGD spatial proximity using GPS-anchored field measurements"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "duckdb>=1.1",
+    "usgs-npwgd",
+]
+
+[tool.uv.sources]
+usgs-npwgd = { path = "../usgs-npwgd", editable = true }
